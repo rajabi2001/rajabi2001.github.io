@@ -42,6 +42,10 @@ a:hover { color: #1748a0; }
 .affiliations { margin-top: 0.4rem; color: var(--muted); font-size: 1rem; }
 .affiliations span { display: inline-block; margin: 0 0.5rem; }
 .footnote { margin-top: 1rem; color: var(--faint); font-size: 0.85rem; }
+/* the venue the paper was accepted to */
+.venue { width: fit-content; margin: 0.9rem auto 0; padding: 0.3rem 1.05rem; border-radius: 999px;
+  border: 1px solid #b9cff2; background: var(--accent-soft); color: #1748a0;
+  font-family: "Google Sans", sans-serif; font-size: 1.1rem; font-weight: 700; letter-spacing: 0.02em; }
 
 .publication-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 1rem; }
 .link-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.1rem; border-radius: 999px;

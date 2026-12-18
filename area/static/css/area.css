@@ -132,6 +132,15 @@ strong { color: var(--text); font-weight: 600; }
 .affiliations sup { font: 500 0.75em var(--mono); color: var(--coarse); margin-right: 0.18em; }
 .note { margin: 0.35rem 0 0; font: 0.7rem var(--mono); letter-spacing: 0.06em; color: var(--muted); opacity: 0.8; }
 .note sup { color: var(--fine); }
+/* the venue the paper was accepted to */
+.venue {
+  width: fit-content; margin: 1rem auto 0; padding: 0.45rem 1rem;
+  font: 500 0.8rem/1 var(--mono); letter-spacing: 0.14em;
+  color: var(--text);
+  border-radius: 999px;
+  border: 1px solid rgba(125, 180, 255, 0.5);
+  background: rgba(125, 180, 255, 0.12);
+}
 
 .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
 .chip {
